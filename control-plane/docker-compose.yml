@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  control-plane:
+    build: .
+    container_name: vaultbrix-control-plane
+    ports:
+      - "4100:4100"
+    env_file:
+      - .env
+    environment:
+      PORT: 4100
+      NODE_ENV: production
+      # Public API URL for MCP endpoint generation
+      API_BASE_URL: https://api.vaultbrix.com
+      # Path prefix for host system metrics (mounted volumes)
+      HOST_PROC: /host/proc
+      HOST_SYS: /host/sys
+      HOST_ETC: /host/etc
+    volumes:
+      # Mount host /proc, /sys, and /etc for VPS health monitoring (read-only)
+      - /proc:/host/proc:ro
+      - /sys:/host/sys:ro
+      - /etc/hostname:/host/etc/hostname:ro
+    restart: unless-stopped
+    networks:
+      - vaultbrix
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:4100/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    stop_grace_period: 30s
+
+networks:
+  vaultbrix:
+    external: true
+    name: supabase_default

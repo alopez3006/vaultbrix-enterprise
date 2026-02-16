@@ -1,0 +1,20 @@
+# =============================================================================
+# Infomaniak Swiss Backup - rclone Configuration
+# =============================================================================
+# This file should be placed at: ~/.config/rclone/rclone.conf on the VPS
+#
+# SECURITY: Do NOT commit this file with real credentials to git.
+# Use the setup script to deploy with environment variables.
+# =============================================================================
+
+[infomaniak-backup]
+type = swift
+env_auth = false
+user = SBI-MP355027
+key = ${INFOMANIAK_BACKUP_PASSWORD}
+auth = https://swiss-backup03.infomaniak.com/identity/v3
+tenant = sb_project_SBI-MP355027
+domain = default
+auth_version = 3
+endpoint_type = public
+storage_url = https://swiss-backup03.infomaniak.com/v1/AUTH_${TENANT_ID}

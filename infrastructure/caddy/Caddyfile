@@ -1,0 +1,90 @@
+# Vaultbrix Caddy Configuration (Development)
+# =============================================
+# Simplified config for local development without DNS challenge.
+
+{
+	# Global options
+	admin :2019
+
+	# On-demand TLS for custom domains
+	# Caddy will call this endpoint before issuing a certificate
+	on_demand_tls {
+		ask http://host.docker.internal:4100/internal/domains/validate
+	}
+
+	# Logging
+	log {
+		output file /var/log/caddy/access.log {
+			roll_size 100mb
+			roll_keep 10
+		}
+		format json
+	}
+
+	# Use internal CA for development (no real certs needed)
+	local_certs
+}
+
+# =============================================================================
+# Local Development (HTTP)
+# =============================================================================
+
+:80 {
+	# Health check
+	handle /health {
+		respond "OK" 200
+	}
+
+	# Route all requests to control plane
+	reverse_proxy host.docker.internal:4100 {
+		header_up Host {host}
+		header_up X-Real-IP {remote_host}
+		header_up X-Forwarded-Host {host}
+	}
+}
+
+# =============================================================================
+# HTTPS with internal certs (development)
+# =============================================================================
+
+:443 {
+	# Use internal (self-signed) TLS for dev
+	tls internal
+
+	# Health check
+	handle /health {
+		respond "OK" 200
+	}
+
+	# Check if it's a custom domain (not vaultbrix.*)
+	@custom_domain {
+		not host *.vaultbrix.com
+		not host localhost
+	}
+
+	handle @custom_domain {
+		reverse_proxy host.docker.internal:4100 {
+			header_up Host {host}
+			header_up X-Forwarded-Host {host}
+			header_up X-Original-Host {host}
+			header_up X-Real-IP {remote_host}
+			header_up X-Custom-Domain "true"
+		}
+	}
+
+	# Default routing
+	handle {
+		reverse_proxy host.docker.internal:4100 {
+			header_up Host {host}
+			header_up X-Real-IP {remote_host}
+		}
+	}
+}
+
+# =============================================================================
+# Admin API (for internal use)
+# =============================================================================
+
+:2019 {
+	# This is handled by Caddy's admin server automatically
+}

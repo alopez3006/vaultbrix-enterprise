@@ -1,0 +1,31 @@
+{
+    "report": {
+        "quarter": "Q1",
+        "year": 2026,
+        "period": {
+            "start": "2026-01-01",
+            "end": "2026-03-31"
+        },
+        "generated_at": "2026-02-14T23:04:30Z"
+    },
+    "compliance_status": {
+        "soc2_readiness_target": 100,
+        "estimated_readiness": 96
+    },
+    "security_controls": {
+        "policy_documents": 2824,
+        "automation_scripts": 9,
+        "database_migrations": 90,
+        "commits_this_quarter": 183
+    },
+    "monitoring": {
+        "last_security_header_scan": "N/A",
+        "last_ssl_check": "N/A",
+        "backup_tests_completed": 0
+    },
+    "action_items": [
+        {"item": "Complete external penetration test", "status": "pending", "priority": "high"},
+        {"item": "Execute quarterly IR drill", "status": "pending", "priority": "high"},
+        {"item": "Complete quarterly access review", "status": "pending", "priority": "medium"}
+    ]
+}

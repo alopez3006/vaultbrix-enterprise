@@ -1,0 +1,794 @@
+[
+  {
+    "timestamp": "2026-02-11T15:43:40.686Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 941
+  },
+  {
+    "timestamp": "2026-02-11T16:39:23.393Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 557
+  },
+  {
+    "timestamp": "2026-02-11T17:41:56.261Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 617
+  },
+  {
+    "timestamp": "2026-02-11T18:41:51.171Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1342
+  },
+  {
+    "timestamp": "2026-02-11T19:45:04.617Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1275
+  },
+  {
+    "timestamp": "2026-02-11T20:24:52.005Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 682
+  },
+  {
+    "timestamp": "2026-02-11T21:07:07.583Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 890
+  },
+  {
+    "timestamp": "2026-02-11T21:49:31.746Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 540
+  },
+  {
+    "timestamp": "2026-02-11T22:22:13.696Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 506
+  },
+  {
+    "timestamp": "2026-02-11T22:59:18.101Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 438
+  },
+  {
+    "timestamp": "2026-02-11T23:43:24.957Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1080
+  },
+  {
+    "timestamp": "2026-02-12T00:01:40.841Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 480
+  },
+  {
+    "timestamp": "2026-02-12T03:19:03.064Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1037
+  },
+  {
+    "timestamp": "2026-02-12T05:12:16.319Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 644
+  },
+  {
+    "timestamp": "2026-02-12T06:17:38.520Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 597
+  },
+  {
+    "timestamp": "2026-02-12T07:33:00.898Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 689
+  },
+  {
+    "timestamp": "2026-02-12T08:07:09.782Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 600
+  },
+  {
+    "timestamp": "2026-02-12T09:06:55.141Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1067
+  },
+  {
+    "timestamp": "2026-02-12T10:07:49.256Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 570
+  },
+  {
+    "timestamp": "2026-02-12T11:08:15.153Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1137
+  },
+  {
+    "timestamp": "2026-02-12T11:56:55.497Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 476
+  },
+  {
+    "timestamp": "2026-02-12T13:40:17.746Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1132
+  },
+  {
+    "timestamp": "2026-02-12T14:37:46.190Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 471
+  },
+  {
+    "timestamp": "2026-02-12T15:34:42.112Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 599
+  },
+  {
+    "timestamp": "2026-02-12T16:39:06.535Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 911
+  },
+  {
+    "timestamp": "2026-02-12T17:45:25.687Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 473
+  },
+  {
+    "timestamp": "2026-02-12T18:41:49.110Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 650
+  },
+  {
+    "timestamp": "2026-02-12T19:41:18.779Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 441
+  },
+  {
+    "timestamp": "2026-02-12T20:18:55.076Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 581
+  },
+  {
+    "timestamp": "2026-02-12T20:57:04.979Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 504
+  },
+  {
+    "timestamp": "2026-02-12T21:44:38.093Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 541
+  },
+  {
+    "timestamp": "2026-02-12T22:17:16.373Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 666
+  },
+  {
+    "timestamp": "2026-02-12T22:54:11.795Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 512
+  },
+  {
+    "timestamp": "2026-02-12T23:34:29.110Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 839
+  },
+  {
+    "timestamp": "2026-02-12T23:59:44.246Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 626
+  },
+  {
+    "timestamp": "2026-02-13T03:18:02.403Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 601
+  },
+  {
+    "timestamp": "2026-02-13T05:06:17.458Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 937
+  },
+  {
+    "timestamp": "2026-02-13T06:12:59.712Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 607
+  },
+  {
+    "timestamp": "2026-02-13T07:18:27.508Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 660
+  },
+  {
+    "timestamp": "2026-02-13T08:02:00.900Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 725
+  },
+  {
+    "timestamp": "2026-02-13T08:59:51.116Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 731
+  },
+  {
+    "timestamp": "2026-02-13T09:58:21.351Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 865
+  },
+  {
+    "timestamp": "2026-02-13T10:55:16.463Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 815
+  },
+  {
+    "timestamp": "2026-02-13T11:37:46.698Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 662
+  },
+  {
+    "timestamp": "2026-02-13T12:01:01.811Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 617
+  },
+  {
+    "timestamp": "2026-02-13T13:24:02.467Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 520
+  },
+  {
+    "timestamp": "2026-02-13T14:13:46.945Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 573
+  },
+  {
+    "timestamp": "2026-02-13T15:05:20.004Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 434
+  },
+  {
+    "timestamp": "2026-02-13T15:59:10.070Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 437
+  },
+  {
+    "timestamp": "2026-02-13T17:01:29.103Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 655
+  },
+  {
+    "timestamp": "2026-02-13T17:53:19.206Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1112
+  },
+  {
+    "timestamp": "2026-02-13T18:53:24.611Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 964
+  },
+  {
+    "timestamp": "2026-02-13T19:43:38.830Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 422
+  },
+  {
+    "timestamp": "2026-02-13T20:20:33.009Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 672
+  },
+  {
+    "timestamp": "2026-02-13T21:02:48.726Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 795
+  },
+  {
+    "timestamp": "2026-02-13T21:50:01.586Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 491
+  },
+  {
+    "timestamp": "2026-02-13T22:25:33.657Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 879
+  },
+  {
+    "timestamp": "2026-02-13T23:02:26.715Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 433
+  },
+  {
+    "timestamp": "2026-02-13T23:42:09.430Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 665
+  },
+  {
+    "timestamp": "2026-02-14T00:03:10.017Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 719
+  },
+  {
+    "timestamp": "2026-02-14T02:50:38.850Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 5013
+  },
+  {
+    "timestamp": "2026-02-14T04:28:46.388Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1089
+  },
+  {
+    "timestamp": "2026-02-14T05:32:45.433Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 645
+  },
+  {
+    "timestamp": "2026-02-14T06:24:33.533Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 610
+  },
+  {
+    "timestamp": "2026-02-14T07:11:20.577Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 973
+  },
+  {
+    "timestamp": "2026-02-14T07:49:41.030Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 426
+  },
+  {
+    "timestamp": "2026-02-14T08:22:17.891Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 468
+  },
+  {
+    "timestamp": "2026-02-14T08:57:12.884Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 472
+  },
+  {
+    "timestamp": "2026-02-14T09:41:06.720Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 663
+  },
+  {
+    "timestamp": "2026-02-14T10:00:39.088Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 670
+  },
+  {
+    "timestamp": "2026-02-14T10:42:56.330Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 467
+  },
+  {
+    "timestamp": "2026-02-14T11:02:52.587Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 435
+  },
+  {
+    "timestamp": "2026-02-14T11:34:08.789Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 654
+  },
+  {
+    "timestamp": "2026-02-14T11:54:11.075Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 428
+  },
+  {
+    "timestamp": "2026-02-14T12:58:38.604Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 928
+  },
+  {
+    "timestamp": "2026-02-14T13:51:30.879Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 602
+  },
+  {
+    "timestamp": "2026-02-14T14:24:22.704Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 679
+  },
+  {
+    "timestamp": "2026-02-14T14:54:21.134Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 586
+  },
+  {
+    "timestamp": "2026-02-14T15:31:19.203Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 427
+  },
+  {
+    "timestamp": "2026-02-14T15:53:46.149Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 622
+  },
+  {
+    "timestamp": "2026-02-14T16:35:19.154Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 506
+  },
+  {
+    "timestamp": "2026-02-14T17:01:31.801Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 639
+  },
+  {
+    "timestamp": "2026-02-14T17:38:25.079Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 554
+  },
+  {
+    "timestamp": "2026-02-14T17:58:02.745Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 521
+  },
+  {
+    "timestamp": "2026-02-14T18:50:27.641Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 738
+  },
+  {
+    "timestamp": "2026-02-14T19:19:31.079Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 575
+  },
+  {
+    "timestamp": "2026-02-14T19:42:57.422Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 641
+  },
+  {
+    "timestamp": "2026-02-14T19:58:10.104Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 607
+  },
+  {
+    "timestamp": "2026-02-14T20:38:19.523Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 668
+  },
+  {
+    "timestamp": "2026-02-14T20:59:25.346Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 649
+  },
+  {
+    "timestamp": "2026-02-14T21:35:25.035Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 2380
+  },
+  {
+    "timestamp": "2026-02-14T21:55:42.893Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 682
+  },
+  {
+    "timestamp": "2026-02-14T22:33:43.440Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 661
+  },
+  {
+    "timestamp": "2026-02-14T22:57:24.467Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 640
+  },
+  {
+    "timestamp": "2026-02-14T23:34:21.127Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1052
+  },
+  {
+    "timestamp": "2026-02-14T23:55:16.327Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 756
+  },
+  {
+    "timestamp": "2026-02-15T02:54:26.687Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 832
+  },
+  {
+    "timestamp": "2026-02-15T04:58:40.213Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 794
+  },
+  {
+    "timestamp": "2026-02-15T06:03:31.399Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 769
+  },
+  {
+    "timestamp": "2026-02-15T07:05:21.908Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 670
+  },
+  {
+    "timestamp": "2026-02-15T07:49:06.357Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 629
+  },
+  {
+    "timestamp": "2026-02-15T08:21:50.081Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 592
+  },
+  {
+    "timestamp": "2026-02-15T08:57:33.430Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 741
+  },
+  {
+    "timestamp": "2026-02-15T09:41:50.951Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 2032
+  },
+  {
+    "timestamp": "2026-02-15T10:01:03.789Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 506
+  },
+  {
+    "timestamp": "2026-02-15T10:43:45.009Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 817
+  },
+  {
+    "timestamp": "2026-02-15T11:03:06.443Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1096
+  },
+  {
+    "timestamp": "2026-02-15T11:34:15.934Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 491
+  },
+  {
+    "timestamp": "2026-02-15T11:54:09.431Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 474
+  },
+  {
+    "timestamp": "2026-02-15T13:00:50.826Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 538
+  },
+  {
+    "timestamp": "2026-02-15T13:52:00.865Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 849
+  },
+  {
+    "timestamp": "2026-02-15T14:26:30.241Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 725
+  },
+  {
+    "timestamp": "2026-02-15T14:56:22.958Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 549
+  },
+  {
+    "timestamp": "2026-02-15T15:34:26.125Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 644
+  },
+  {
+    "timestamp": "2026-02-15T15:55:41.657Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 648
+  },
+  {
+    "timestamp": "2026-02-15T16:41:14.536Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 542
+  },
+  {
+    "timestamp": "2026-02-15T17:04:20.147Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1147
+  },
+  {
+    "timestamp": "2026-02-15T17:40:41.470Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 841
+  },
+  {
+    "timestamp": "2026-02-15T18:00:19.746Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 554
+  },
+  {
+    "timestamp": "2026-02-15T18:53:12.191Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 410
+  },
+  {
+    "timestamp": "2026-02-15T19:26:58.490Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 437
+  },
+  {
+    "timestamp": "2026-02-15T19:49:12.100Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 1447
+  },
+  {
+    "timestamp": "2026-02-15T20:15:39.952Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 682
+  },
+  {
+    "timestamp": "2026-02-15T20:46:55.038Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 692
+  },
+  {
+    "timestamp": "2026-02-15T21:12:35.797Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 773
+  },
+  {
+    "timestamp": "2026-02-15T21:42:49.638Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 608
+  },
+  {
+    "timestamp": "2026-02-15T21:59:41.018Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 475
+  },
+  {
+    "timestamp": "2026-02-15T22:39:06.089Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 533
+  },
+  {
+    "timestamp": "2026-02-15T23:00:52.788Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 401
+  },
+  {
+    "timestamp": "2026-02-15T23:38:30.327Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 432
+  },
+  {
+    "timestamp": "2026-02-15T23:59:43.716Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 798
+  },
+  {
+    "timestamp": "2026-02-16T00:19:57.477Z",
+    "status": "up",
+    "code": 307,
+    "responseTime": 43
+  }
+]

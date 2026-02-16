@@ -1,0 +1,86 @@
+[
+  {
+    "id": "inc-1771191769030",
+    "title": "Brief API interruption during scheduled deployment",
+    "service": "API",
+    "status": "resolved",
+    "severity": "minor",
+    "createdAt": "2026-02-15T23:53:00.000Z",
+    "updates": [
+      {
+        "timestamp": "2026-02-15T23:53:00.000Z",
+        "status": "identified",
+        "message": "Brief interruption (~10 seconds) during control-plane deployment. Some requests received 502 responses."
+      },
+      {
+        "timestamp": "2026-02-15T23:53:10.000Z",
+        "status": "resolved",
+        "message": "Deployment completed successfully. All services operational."
+      }
+    ],
+    "resolvedAt": "2026-02-15T23:53:10.000Z"
+  },
+  {
+    "id": "inc-1771173675026",
+    "title": "Website is experiencing issues",
+    "service": "Website",
+    "status": "resolved",
+    "severity": "major",
+    "createdAt": "2026-02-15T16:41:15.026Z",
+    "updates": [
+      {
+        "timestamp": "2026-02-15T16:41:15.026Z",
+        "status": "investigating",
+        "message": "Website is not responding as expected. Our team is investigating."
+      },
+      {
+        "timestamp": "2026-02-15T17:04:20.962Z",
+        "status": "resolved",
+        "message": "Website is back online and operating normally."
+      }
+    ],
+    "resolvedAt": "2026-02-15T17:04:20.962Z"
+  },
+  {
+    "id": "inc-1771037439296",
+    "title": "Website is experiencing issues",
+    "service": "Website",
+    "status": "resolved",
+    "severity": "major",
+    "createdAt": "2026-02-14T02:50:39.296Z",
+    "updates": [
+      {
+        "timestamp": "2026-02-14T02:50:39.296Z",
+        "status": "investigating",
+        "message": "Website is not responding as expected. Our team is investigating."
+      },
+      {
+        "timestamp": "2026-02-14T04:28:47.117Z",
+        "status": "resolved",
+        "message": "Website is back online and operating normally."
+      }
+    ],
+    "resolvedAt": "2026-02-14T04:28:47.117Z"
+  },
+  {
+    "id": "inc-1770907066620",
+    "title": "Website is experiencing issues",
+    "service": "Website",
+    "status": "resolved",
+    "severity": "major",
+    "createdAt": "2026-02-12T14:37:46.620Z",
+    "updates": [
+      {
+        "timestamp": "2026-02-12T14:37:46.620Z",
+        "status": "investigating",
+        "message": "Website is not responding as expected. Our team is investigating."
+      },
+      {
+        "timestamp": "2026-02-12T15:34:42.853Z",
+        "status": "resolved",
+        "message": "Website is back online and operating normally."
+      }
+    ],
+    "resolvedAt": "2026-02-12T15:34:42.853Z"
+  }
+]

@@ -1,0 +1,57 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.dev
+
+# Backups (SOC 2 - sensitive data)
+backups/
+*.sql.gz
+*.sql.bak
+
+# Claude Code settings (contains API keys)
+.claude/settings.local.json
+.claude/.session-context
+.claude/.hook-debug.log
+
+# Snipara OAuth tokens
+.snipara/
+~/.snipara/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Credentials
+*.pem
+*.key
+credentials.json
+rclone.conf.vps
+scripts/infomaniak-backup/rclone.conf.vps
+
+# Secret rotation backups
+.env-backups/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

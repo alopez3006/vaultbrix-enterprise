@@ -1,0 +1,70 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Run secret scanning on staged files
+echo "Running secret scan on staged files..."
+
+# Get list of staged files
+STAGED_FILES=$(git diff --cached --name-only --diff-filter=ACM)
+
+if [ -z "$STAGED_FILES" ]; then
+  echo "No staged files to scan"
+  exit 0
+fi
+
+# Files to ignore (matching ignorePatterns in .secretlintrc.json)
+# These contain template connection strings, not actual secrets
+IGNORE_PATTERNS="
+control-plane/src/routes/projects.ts
+control-plane/.env.example
+docs/DEBUG_LOG
+docs/SOC2_COMPLIANCE.md
+"
+
+# Filter out ignored files
+FILTERED_FILES=""
+for file in $STAGED_FILES; do
+  SKIP=0
+  for pattern in $IGNORE_PATTERNS; do
+    case "$file" in
+      *"$pattern"*) SKIP=1; break ;;
+    esac
+  done
+  if [ $SKIP -eq 0 ]; then
+    FILTERED_FILES="$FILTERED_FILES $file"
+  fi
+done
+
+FILTERED_FILES=$(echo "$FILTERED_FILES" | xargs)
+
+if [ -z "$FILTERED_FILES" ]; then
+  echo "All staged files are in ignore list, skipping scan"
+  exit 0
+fi
+
+# Check if secretlint is available
+if command -v npx &> /dev/null; then
+  # Run secretlint on filtered staged files
+  echo "$FILTERED_FILES" | xargs npx secretlint --secretlintrc .secretlintrc.json 2>/dev/null
+
+  if [ $? -ne 0 ]; then
+    echo ""
+    echo "=========================================="
+    echo "SECRET DETECTED IN STAGED FILES!"
+    echo "=========================================="
+    echo ""
+    echo "Please remove the secret before committing."
+    echo "If this is a false positive, you can:"
+    echo "  1. Add the pattern to .secretlintrc.json 'allows'"
+    echo "  2. Use 'git commit --no-verify' (not recommended)"
+    echo ""
+    exit 1
+  fi
+
+  echo "Secret scan passed!"
+else
+  echo "Warning: secretlint not found, skipping secret scan"
+  echo "Install with: npm install -g secretlint @secretlint/secretlint-rule-preset-recommend"
+fi
+
+exit 0

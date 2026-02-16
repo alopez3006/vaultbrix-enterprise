@@ -1,0 +1,31 @@
+# CODEOWNERS - Defines code review requirements
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owner for everything
+* @alopez3006
+
+# Frontend
+/frontend/ @alopez3006
+
+# Control Plane / Backend
+/control-plane/ @alopez3006
+
+# Infrastructure
+/infrastructure/ @alopez3006
+/supabase/ @alopez3006
+
+# Security-sensitive files (require explicit review)
+/.github/workflows/ @alopez3006
+/.github/SECURITY.md @alopez3006
+/control-plane/src/middleware/auth* @alopez3006
+/control-plane/src/middleware/rateLimit* @alopez3006
+/control-plane/src/services/audit* @alopez3006
+/control-plane/src/db/migrations/ @alopez3006
+
+# Environment and secrets templates
+*.env* @alopez3006
+**/docker-compose*.yml @alopez3006
+
+# Documentation
+/docs/ @alopez3006
+*.md @alopez3006

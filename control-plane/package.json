@@ -1,0 +1,32 @@
+{
+  "name": "vaultbrix-control-plane",
+  "version": "0.1.0",
+  "description": "Vaultbrix Control Plane API - Multi-tenant management",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "start": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outdir ./dist --target bun",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@hono/swagger-ui": "^0.4.0",
+    "@hono/zod-openapi": "^0.16.0",
+    "@sentry/node": "^8.0.0",
+    "hono": "^4.0.0",
+    "ioredis": "^5.9.2",
+    "jose": "^5.2.0",
+    "mysql2": "^3.16.3",
+    "nanoid": "^5.0.0",
+    "pino": "^8.19.0",
+    "pino-pretty": "^10.3.0",
+    "postgres": "^3.4.0",
+    "resend": "^6.9.1",
+    "stripe": "^14.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.0.0",
+    "typescript": "^5.3.0"
+  }
+}

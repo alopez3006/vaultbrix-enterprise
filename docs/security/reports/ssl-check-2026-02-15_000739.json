@@ -1,0 +1,14 @@
+{
+    "timestamp": "2026-02-14T23:07:43Z",
+    "thresholds": {
+        "warning_days": 30,
+        "critical_days": 7
+    },
+    "summary": {
+        "total_checked": 4,
+        "valid": 4,
+        "warning": 0,
+        "critical": 0
+    },
+    "certificates": [{"domain":"vaultbrix.com","status":"valid","days_remaining":84,"expires":"May 10 09:36:22 2026 GMT","issuer":"C = US, O = Let's Encrypt, CN = E7","subject":"CN = vaultbrix.com"},{"domain":"www.vaultbrix.com","status":"valid","days_remaining":84,"expires":"May 10 10:01:14 2026 GMT","issuer":"C = US, O = Let's Encrypt, CN = E8","subject":"CN = www.vaultbrix.com"},{"domain":"app.vaultbrix.com","status":"valid","days_remaining":84,"expires":"May 10 09:36:23 2026 GMT","issuer":"C = US, O = Let's Encrypt, CN = E8","subject":"CN = app.vaultbrix.com"},{"domain":"api.vaultbrix.com","status":"valid","days_remaining":84,"expires":"May 10 09:36:22 2026 GMT","issuer":"C = US, O = Let's Encrypt, CN = E8","subject":"CN = api.vaultbrix.com"}]
+}

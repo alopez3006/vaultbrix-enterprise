@@ -1,0 +1,167 @@
+# CI workflow - runs tests, type checking, and security scans on PRs
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  # Frontend checks
+  frontend:
+    name: Frontend
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v3
+        with:
+          version: 9
+
+      - name: Get pnpm store directory
+        shell: bash
+        run: |
+          echo "STORE_PATH=$(pnpm store path --silent)" >> $GITHUB_ENV
+
+      - uses: actions/cache@v4
+        name: Setup pnpm cache
+        with:
+          path: ${{ env.STORE_PATH }}
+          key: ${{ runner.os }}-pnpm-store-${{ hashFiles('**/pnpm-lock.yaml') }}
+          restore-keys: |
+            ${{ runner.os }}-pnpm-store-
+
+      - name: Install dependencies
+        working-directory: ./frontend
+        run: pnpm install --frozen-lockfile
+
+      - name: Type check
+        working-directory: ./frontend
+        run: pnpm tsc --noEmit
+
+      - name: Lint
+        working-directory: ./frontend
+        run: pnpm lint
+
+      - name: Build
+        working-directory: ./frontend
+        run: pnpm build
+        env:
+          NEXT_PUBLIC_API_URL: http://localhost:4100
+          NEXT_PUBLIC_SITE_URL: https://vaultbrix.com
+
+  # Control plane checks
+  control-plane:
+    name: Control Plane
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v1
+        with:
+          bun-version: latest
+
+      - name: Install dependencies
+        working-directory: ./control-plane
+        run: bun install --frozen-lockfile
+
+      - name: Type check
+        working-directory: ./control-plane
+        run: bun run tsc --noEmit
+
+      - name: Lint
+        working-directory: ./control-plane
+        run: bun run lint || true
+
+      - name: Test
+        working-directory: ./control-plane
+        run: bun test
+        env:
+          NODE_ENV: test
+
+  # Secret scanning
+  secrets-scan:
+    name: Secret Scanning
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install secretlint
+        run: npm install -g secretlint @secretlint/secretlint-rule-preset-recommend
+
+      - name: Create secretlint config
+        run: |
+          cat > .secretlintrc.json << 'EOF'
+          {
+            "rules": [
+              {
+                "id": "@secretlint/secretlint-rule-preset-recommend"
+              }
+            ]
+          }
+          EOF
+
+          cat > .secretlintignore << 'EOF'
+          node_modules/
+          supabase/
+          docs/
+          **/dist/
+          **/build/
+          **/*.lock
+          **/pnpm-lock.yaml
+          **/bun.lockb
+          **/.next/
+          **/*.svg
+          **/*.png
+          **/*.ico
+          **/*.woff
+          **/*.woff2
+          **/*.ttf
+          **/*.eot
+          **/*.md
+          **/.env.example
+          **/.env.*.example
+          **/*.test.ts
+          **/*.spec.ts
+          **/test-setup.ts
+          **/migrations/page.tsx
+          EOF
+
+      - name: Run secret scan
+        run: |
+          secretlint "**/*" \
+            || (echo "Secrets detected! Please remove them before committing." && exit 1)
+
+  # Require all checks to pass
+  ci-success:
+    name: CI Success
+    runs-on: ubuntu-latest
+    needs: [frontend, control-plane, secrets-scan]
+    if: always()
+
+    steps:
+      - name: Check all jobs passed
+        run: |
+          if [[ "${{ needs.frontend.result }}" != "success" || "${{ needs.control-plane.result }}" != "success" || "${{ needs.secrets-scan.result }}" != "success" ]]; then
+            echo "One or more jobs failed"
+            exit 1
+          fi
+          echo "All jobs passed!"

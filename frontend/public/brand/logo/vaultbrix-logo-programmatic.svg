@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1a1a1e"/>
+      <stop offset="50%" stop-color="#1a1a1e"/>
+      <stop offset="50%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shield icon (scaled down) - RED outline per brand reference -->
+  <g transform="translate(5, 5) scale(0.58)">
+    <path d="M50 5 L95 20 L95 60 Q95 95 50 115 Q5 95 5 60 L5 20 Z"
+          fill="url(#shieldGrad)"
+          stroke="#dc2626"
+          stroke-width="3"/>
+    <circle cx="35" cy="50" r="12" fill="#ffffff"/>
+    <path d="M30 55 L30 80 L40 80 L40 55 Z" fill="#ffffff"/>
+    <rect x="60" y="40" width="20" height="8" fill="#ffffff"/>
+    <rect x="66" y="34" width="8" height="20" fill="#ffffff"/>
+  </g>
+
+  <!-- VaultBrix text -->
+  <text x="80" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="600">
+    <tspan fill="#ffffff">Vault</tspan><tspan fill="#dc2626">Brix</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="80" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="500" letter-spacing="2" fill="#9ca3af">
+    SWISS DATA SOVEREIGNTY
+  </text>
+</svg>

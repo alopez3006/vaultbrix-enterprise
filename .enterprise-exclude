@@ -1,0 +1,80 @@
+# Enterprise Distribution Exclusion List
+# ======================================
+# Files listed here should NOT be included in the enterprise self-hosted distribution.
+# These files contain cloud-only licensing logic that must remain on Vaultbrix servers.
+#
+# The enterprise distribution uses a separate repository: vaultbrix-enterprise
+# This file documents what to exclude when syncing to that repo.
+
+# ============================================================================
+# LICENSING SERVER-SIDE (CLOUD-ONLY) - CRITICAL
+# ============================================================================
+# These files contain license key generation, validation, and management logic.
+# If included in enterprise distribution, customers could bypass licensing.
+
+control-plane/src/services/licensing.ts
+control-plane/src/routes/licensing.ts
+control-plane/src/db/migrations/027_self_hosted_licenses.sql
+
+# ============================================================================
+# BILLING & STRIPE INTEGRATION (CLOUD-ONLY)
+# ============================================================================
+# Enterprise customers have pre-purchased licenses, no Stripe integration needed.
+
+control-plane/src/services/billing.ts
+control-plane/src/routes/billing.ts
+control-plane/src/db/migrations/*billing*.sql
+control-plane/src/db/migrations/*stripe*.sql
+
+# ============================================================================
+# INTERNAL ADMIN TOOLS (CLOUD-ONLY)
+# ============================================================================
+# Admin endpoints for license management, customer management, etc.
+
+control-plane/src/routes/admin.ts
+control-plane/src/routes/admin-licenses.ts
+
+# ============================================================================
+# CLOUD INFRASTRUCTURE CONFIGS
+# ============================================================================
+# Production deployment configs for cloud infrastructure
+
+.github/workflows/deploy-production.yml
+.github/workflows/deploy-staging.yml
+infrastructure/caddy/Caddyfile.production
+vaultbrix-infra/
+
+# ============================================================================
+# INTERNAL DOCUMENTATION
+# ============================================================================
+# Internal runbooks and pricing documentation
+
+docs/internal/
+docs/PRICING_STRATEGY.md
+docs/CLOUD_OPERATIONS.md
+
+# ============================================================================
+# SAFE TO INCLUDE (Frontend License UI)
+# ============================================================================
+# NOTE: These files ARE safe to include because they call the cloud API:
+#   - frontend/src/hooks/useLicense.ts     (calls https://api.vaultbrix.com)
+#   - frontend/src/app/dashboard/settings/license/page.tsx (UI only)
+#
+# Enterprise customers need these to activate their licenses via our cloud API.
+# The API_BASE_URL defaults to 'https://api.vaultbrix.com', ensuring all
+# license operations are validated against our servers.
+
+# ============================================================================
+# SYNC INSTRUCTIONS
+# ============================================================================
+# To sync changes to vaultbrix-enterprise repo:
+#
+# 1. Run: scripts/enterprise/sync-to-enterprise.sh
+# 2. The script will:
+#    - Copy all files EXCEPT those listed above
+#    - Commit to vaultbrix-enterprise repo
+#    - Tag with version from package.json
+#
+# Manual verification:
+# - Ensure no licensing.ts or billing.ts files are in enterprise repo
+# - Ensure useLicense.ts still points to https://api.vaultbrix.com

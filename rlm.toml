@@ -1,0 +1,19 @@
+[rlm]
+backend = "openai"
+model = "gpt-4o-mini"
+environment = "local"
+max_depth = 6
+max_subcalls = 12
+token_budget = 50000
+timeout_seconds = 300
+verbose = true
+
+# Docker settings (when environment = "docker")
+docker_image = "python:3.11-slim"
+docker_cpus = 2.0
+docker_memory = "1g"
+
+# Snipara integration (uses OAuth token from ~/.snipara/tokens.json)
+snipara_project_slug = "vaultbrix"
+snipara_auth = "oauth"
+memory_enabled = true

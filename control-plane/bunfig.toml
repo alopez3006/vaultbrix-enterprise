@@ -1,0 +1,5 @@
+# Bun configuration for Vaultbrix Control Plane
+
+[test]
+# Preload test setup to set environment variables before test files import
+preload = ["./test-setup.ts"]

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "snipara": {
+      "type": "http",
+      "url": "https://api.snipara.com/mcp/vaulbrix",
+      "headers": {
+        "X-API-Key": "${SNIPARA_API_KEY}"
+      }
+    }
+  }
+}
