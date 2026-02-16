@@ -1,0 +1,104 @@
+VAULTBRIX COMMERCIAL LICENSE AGREEMENT
+
+Copyright (c) 2024-2026 Vaultbrix. All rights reserved.
+
+IMPORTANT: READ CAREFULLY BEFORE USING THIS SOFTWARE.
+
+This Commercial License Agreement ("Agreement") is a legal agreement between you
+(either an individual or a single entity, "Licensee") and Vaultbrix ("Licensor")
+for the Vaultbrix Self-Hosted Enterprise software product ("Software").
+
+BY INSTALLING, COPYING, OR OTHERWISE USING THE SOFTWARE, YOU AGREE TO BE BOUND
+BY THE TERMS OF THIS AGREEMENT.
+
+1. GRANT OF LICENSE
+
+   Subject to payment of applicable license fees and compliance with this
+   Agreement, Licensor grants Licensee a non-exclusive, non-transferable license
+   to:
+
+   a) Install and use the Software on servers owned or controlled by Licensee
+   b) Make copies of the Software for backup and archival purposes
+   c) Modify the Software for internal use only
+
+2. LICENSE TIERS
+
+   The Software is available under the following license tiers:
+
+   - Starter: Core platform features, email support
+   - Pro: MCP Server, Snipara Engine, priority support
+   - Enterprise: Dedicated CSM, SLA, compliance documentation
+
+   Features available depend on the purchased license tier.
+
+3. LICENSE VALIDATION
+
+   The Software requires periodic license validation via the Vaultbrix cloud
+   service (api.vaultbrix.com). This validation:
+
+   a) Verifies license authenticity
+   b) Confirms feature entitlements
+   c) Checks maintenance status
+
+   No customer data is transmitted during validation.
+
+4. RESTRICTIONS
+
+   Licensee shall NOT:
+
+   a) Distribute, sublicense, or transfer the Software to third parties
+   b) Remove or alter any proprietary notices or labels
+   c) Use the Software to provide hosting services to third parties
+   d) Reverse engineer, decompile, or disassemble the Software
+   e) Circumvent license validation mechanisms
+   f) Use the Software beyond the scope of the purchased license
+
+5. MAINTENANCE AND SUPPORT
+
+   a) Annual Subscriptions: Includes updates and support for the subscription
+      period
+   b) Perpetual Licenses: Includes first year of maintenance; subsequent years
+      require annual maintenance fee (20% of license cost)
+   c) Without active maintenance, Licensee may continue using the last licensed
+      version but will not receive updates or support
+
+6. INTELLECTUAL PROPERTY
+
+   The Software and all copies remain the exclusive property of Licensor.
+   This Agreement does not transfer ownership of any intellectual property.
+
+7. WARRANTY DISCLAIMER
+
+   THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. LICENSOR
+   DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+   THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+   PURPOSE.
+
+8. LIMITATION OF LIABILITY
+
+   IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+   CONSEQUENTIAL, OR PUNITIVE DAMAGES, REGARDLESS OF THE CAUSE OF ACTION OR
+   THE NATURE OF THE CLAIM.
+
+9. TERMINATION
+
+   This Agreement is effective until terminated. It will terminate automatically
+   if Licensee fails to comply with any term. Upon termination, Licensee must
+   destroy all copies of the Software.
+
+10. GOVERNING LAW
+
+    This Agreement shall be governed by the laws of Switzerland, without regard
+    to its conflict of law provisions.
+
+11. ENTIRE AGREEMENT
+
+    This Agreement constitutes the entire agreement between the parties and
+    supersedes all prior agreements and understandings.
+
+For licensing inquiries:
+- Email: enterprise@vaultbrix.com
+- Web: https://vaultbrix.com/contact/enterprise
+
+Vaultbrix
+Switzerland
